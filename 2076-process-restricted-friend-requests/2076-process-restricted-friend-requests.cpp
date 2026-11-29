@@ -3,9 +3,7 @@ public:
     vector<int> parent, sz;
     int cnt;
 
-    DSU(int n): parent(n), sz(n, 1), cnt(n) {
-        iota(parent.begin(), parent.end(), 0);
-    }
+    DSU(int n): parent(n), sz(n, 1), cnt(n) {iota(parent.begin(), parent.end(), 0);}
 
     int find(int x) {
         if(parent[x] != x) parent[x] = find(parent[x]);
@@ -28,10 +26,11 @@ public:
         DSU dsu(n);
         vector<bool> ans;
 
-        for(auto& r : requests) {
+        for(auto& r : requests) 
+        {
             int u = dsu.find(r[0]), v = dsu.find(r[1]);
 
-            bool ok = u == v || none_of(restrictions.begin(), restrictions.end(), [&](auto& t) {
+            bool ok = u == v || none_of(restrictions.begin(), restrictions.end(), [&](auto& t){
                 int x = dsu.find(t[0]), y = dsu.find(t[1]);
                 return (x == u && y == v) || (x == v && y == u);
             });
