@@ -24,8 +24,7 @@ public:
 
 class Solution {
 public:
-    vector<bool> friendRequests(int n, vector<vector<int>>& restrictions,
-                               vector<vector<int>>& requests) {
+    vector<bool> friendRequests(int n, vector<vector<int>>& restrictions, vector<vector<int>>& requests) {
         DSU dsu(n);
         vector<bool> ans;
 
