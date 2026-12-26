@@ -92,6 +92,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/xuzz0407/LeetCode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3745-maximum-number-of-items-from-sale-ii](https://github.com/xuzz0407/LeetCode/tree/main/3745-maximum-number-of-items-from-sale-ii/) | undefined |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/xuzz0407/LeetCode/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
+| [3842-toggle-light-bulbs](https://github.com/xuzz0407/LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3852-path-existence-queries-in-a-graph-ii](https://github.com/xuzz0407/LeetCode/tree/main/3852-path-existence-queries-in-a-graph-ii/) | undefined |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/xuzz0407/LeetCode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/xuzz0407/LeetCode/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
@@ -137,6 +138,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/xuzz0407/LeetCode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/xuzz0407/LeetCode/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3731-find-missing-elements](https://github.com/xuzz0407/LeetCode/tree/main/3731-find-missing-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/xuzz0407/LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/xuzz0407/LeetCode/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [4212-toggle-light-bulbs](https://github.com/xuzz0407/LeetCode/tree/main/4212-toggle-light-bulbs/) | undefined |
 ## Binary Search
@@ -292,6 +294,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3731-find-missing-elements](https://github.com/xuzz0407/LeetCode/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/xuzz0407/LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3745-maximum-number-of-items-from-sale-ii](https://github.com/xuzz0407/LeetCode/tree/main/3745-maximum-number-of-items-from-sale-ii/) | undefined |
+| [3842-toggle-light-bulbs](https://github.com/xuzz0407/LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3852-path-existence-queries-in-a-graph-ii](https://github.com/xuzz0407/LeetCode/tree/main/3852-path-existence-queries-in-a-graph-ii/) | undefined |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/xuzz0407/LeetCode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/xuzz0407/LeetCode/tree/main/3886-sum-of-sortable-integers/) | Hard |
@@ -499,6 +502,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3360-stone-removal-game](https://github.com/xuzz0407/LeetCode/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/xuzz0407/LeetCode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/xuzz0407/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/xuzz0407/LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/xuzz0407/LeetCode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [4212-toggle-light-bulbs](https://github.com/xuzz0407/LeetCode/tree/main/4212-toggle-light-bulbs/) | undefined |
 ## Stack
