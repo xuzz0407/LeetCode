@@ -405,6 +405,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3875-construct-uniform-parity-array-i](https://github.com/xuzz0407/LeetCode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/xuzz0407/LeetCode/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/xuzz0407/LeetCode/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [4275-traffic-signal-color](https://github.com/xuzz0407/LeetCode/tree/main/4275-traffic-signal-color/) | undefined |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -460,6 +461,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3884-first-matching-character-from-both-ends](https://github.com/xuzz0407/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/xuzz0407/LeetCode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/xuzz0407/LeetCode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
+| [4275-traffic-signal-color](https://github.com/xuzz0407/LeetCode/tree/main/4275-traffic-signal-color/) | undefined |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -505,6 +507,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3842-toggle-light-bulbs](https://github.com/xuzz0407/LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/xuzz0407/LeetCode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [4212-toggle-light-bulbs](https://github.com/xuzz0407/LeetCode/tree/main/4212-toggle-light-bulbs/) | undefined |
+| [4275-traffic-signal-color](https://github.com/xuzz0407/LeetCode/tree/main/4275-traffic-signal-color/) | undefined |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
