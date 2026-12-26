@@ -103,6 +103,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3934-smallest-unique-subarray](https://github.com/xuzz0407/LeetCode/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/xuzz0407/LeetCode/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/xuzz0407/LeetCode/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
+| [4212-toggle-light-bulbs](https://github.com/xuzz0407/LeetCode/tree/main/4212-toggle-light-bulbs/) | undefined |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -137,6 +138,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/xuzz0407/LeetCode/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3731-find-missing-elements](https://github.com/xuzz0407/LeetCode/tree/main/3731-find-missing-elements/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/xuzz0407/LeetCode/tree/main/3934-smallest-unique-subarray/) | Hard |
+| [4212-toggle-light-bulbs](https://github.com/xuzz0407/LeetCode/tree/main/4212-toggle-light-bulbs/) | undefined |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -293,6 +295,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3852-path-existence-queries-in-a-graph-ii](https://github.com/xuzz0407/LeetCode/tree/main/3852-path-existence-queries-in-a-graph-ii/) | undefined |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/xuzz0407/LeetCode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/xuzz0407/LeetCode/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [4212-toggle-light-bulbs](https://github.com/xuzz0407/LeetCode/tree/main/4212-toggle-light-bulbs/) | undefined |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -497,6 +500,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3498-reverse-degree-of-a-string](https://github.com/xuzz0407/LeetCode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/xuzz0407/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/xuzz0407/LeetCode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [4212-toggle-light-bulbs](https://github.com/xuzz0407/LeetCode/tree/main/4212-toggle-light-bulbs/) | undefined |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
